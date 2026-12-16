@@ -2,11 +2,11 @@
 
 # ctrl**Cheese** 
 
-**Software Studio aus Deutschland.**
+**Softwarestudio aus Dresden.**
 
 Web · Apps · KI — mit Senior-Expertise und echtem Fokus auf Ergebnisse.
 
-[Website](https://ctrlcheese.de) · [Kontakt](mailto:info@ctrlcheese.de) · [Leistungen](https://ctrlcheese.de/leistungen/)
+[Website](https://ctrlcheese.de/) · [Leistungen](https://ctrlcheese.de/leistungen/) · [Für Gründer](https://ctrlcheese.de/leistungen/gruender/) · [Arbeiten](https://ctrlcheese.de/arbeiten/) · [Kontakt](https://ctrlcheese.de/kontakt/)
 
 </div>
 
@@ -14,7 +14,7 @@ Web · Apps · KI — mit Senior-Expertise und echtem Fokus auf Ergebnisse.
 
 ## Was wir tun
 
-Wir sind ein kleines, fokussiertes Software-Studio aus Deutschland.  
+Wir sind ein kleines Softwarestudio aus Dresden: Websites, Online-Shops, Web-Apps und Mobile Apps für Gründer und kleine Unternehmen.  
 Keine Agentur-Hierarchien — Sie arbeiten direkt mit den Entwicklern.
 
 | 🌐 Webentwicklung | ⚙️ Custom Software | 🤖 KI-Integration |
